@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abriu por quê?</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    font-size:40px;
+}
+
+img{
+    max-width:90%;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+button{
+    padding:12px 20px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+#msg{
+    display:none;
+    margin-top:20px;
+    font-size:22px;
+}
+</style>
+</head>
+<body>
+
+<h1>Abriu por quê? Kkk 😂</h1>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ1eO4MtYPezU52d5NYtxUE8vTPmXEE9YIW8qemPcEma1mEvOjp3GnLec&s=10" alt="Imagem">
+
+<br>
+
+<button onclick="clicar()">Eu não sou curioso</button>
+
+<div id="msg"></div>
+
+<script>
+let cliques = 0;
+
+function clicar() {
+    cliques++;
+
+    const msg = document.getElementById("msg");
+    msg.style.display = "block";
+
+    if (cliques < 5) {
+        msg.innerHTML = `Hmm... você clicou ${cliques} vez(es) 😏`;
+    } else {
+        msg.innerHTML = `
+            <h2>Pra que você tá clicando oxi? 😂</h2>
+            <p>Já entendi que você é curioso kkk 👀</p>
+        `;
+    }
+}
+</script>
+
+</body>
+</html>
